@@ -6,4 +6,4 @@ data/raw/*.pkl
 reports/generated/
 venv/
 .venv/
-lancer.bat
+lancer_local.bat
