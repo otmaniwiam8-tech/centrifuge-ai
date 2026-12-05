@@ -1,0 +1,20 @@
+pandas>=2.1
+numpy>=1.26
+scipy
+scikit-learn>=1.4
+openpyxl
+pyarrow
+matplotlib
+seaborn
+plotly>=5.20
+streamlit>=1.36
+joblib
+requests
+reportlab
+python-docx
+python-dotenv
+# Modèles avancés (non exécutés dans l'environnement de développement initial, sans accès réseau)
+tensorflow>=2.15
+lightgbm
+optuna
+shap

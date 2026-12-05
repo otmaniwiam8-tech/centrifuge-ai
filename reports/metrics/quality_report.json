@@ -1,0 +1,194 @@
+{
+  "n_observations_brutes": 525600,
+  "n_observations_grille": 525600,
+  "date_min": "2022-09-05 01:00:00",
+  "date_max": "2023-09-05 00:59:00",
+  "frequence_s": {
+    "60.0": 525599
+  },
+  "doublons_date": 0,
+  "doublons_lignes": 0,
+  "valeurs_infinies": {
+    "Torque": 0,
+    "Vibration": 0,
+    "Temp_Solid": 0,
+    "Temp_Liquid": 0
+  },
+  "manquants_bruts": {
+    "Torque": 43094,
+    "Vibration": 43094,
+    "Temp_Solid": 43094,
+    "Temp_Liquid": 58704
+  },
+  "manquants_bruts_%": {
+    "Torque": 8.199,
+    "Vibration": 8.199,
+    "Temp_Solid": 8.199,
+    "Temp_Liquid": 11.169
+  },
+  "stats_brutes": {
+    "Torque": {
+      "count": 482506.0,
+      "mean": 70.267,
+      "std": 20.092,
+      "min": 0.0,
+      "25%": 65.681,
+      "50%": 76.173,
+      "75%": 82.606,
+      "max": 94.466
+    },
+    "Vibration": {
+      "count": 482506.0,
+      "mean": 5.362,
+      "std": 2.909,
+      "min": 0.052,
+      "25%": 4.485,
+      "50%": 6.158,
+      "75%": 7.55,
+      "max": 19.543
+    },
+    "Temp_Solid": {
+      "count": 482506.0,
+      "mean": 66.169,
+      "std": 7.129,
+      "min": 17.239,
+      "25%": 61.994,
+      "50%": 67.243,
+      "75%": 71.322,
+      "max": 81.51
+    },
+    "Temp_Liquid": {
+      "count": 466896.0,
+      "mean": 55.499,
+      "std": 22.667,
+      "min": 0.0,
+      "25%": 57.817,
+      "50%": 63.76,
+      "75%": 68.401,
+      "max": 115.477
+    }
+  },
+  "blocs_manquants_3_capteurs": [
+    {
+      "debut": "2023-06-02 20:00:00",
+      "fin": "2023-06-29 15:07:00",
+      "duree_min": 38588
+    },
+    {
+      "debut": "2023-05-06 08:32:00",
+      "fin": "2023-05-09 11:05:00",
+      "duree_min": 4474
+    },
+    {
+      "debut": "2022-10-05 10:07:00",
+      "fin": "2022-10-05 10:35:00",
+      "duree_min": 29
+    },
+    {
+      "debut": "2022-10-11 08:30:00",
+      "fin": "2022-10-11 08:30:00",
+      "duree_min": 1
+    },
+    {
+      "debut": "2023-08-03 15:06:00",
+      "fin": "2023-08-03 15:06:00",
+      "duree_min": 1
+    },
+    {
+      "debut": "2023-09-04 23:28:00",
+      "fin": "2023-09-04 23:28:00",
+      "duree_min": 1
+    }
+  ],
+  "temp_liquid_zeros": {
+    "n": 60393,
+    "n_blocs": 34,
+    "plus_long_bloc_min": 39460,
+    "plus_long_bloc_debut": "2022-11-03 04:50:00"
+  },
+  "valeurs_hors_limites_physiques": {
+    "Torque": 0,
+    "Vibration": 0,
+    "Temp_Solid": 0,
+    "Temp_Liquid": 0
+  },
+  "imputees": {
+    "Torque": 3,
+    "Vibration": 3,
+    "Temp_Solid": 3,
+    "Temp_Liquid": 69
+  },
+  "manquants_apres_nettoyage": {
+    "Torque": 43091,
+    "Vibration": 43091,
+    "Temp_Solid": 43091,
+    "Temp_Liquid": 119028
+  },
+  "depassements_seuils_alarme": {
+    "Torque": {
+      "seuil": 85.0,
+      "n": 79243,
+      "%_valides": 16.423
+    },
+    "Vibration": {
+      "seuil": 12.0,
+      "n": 394,
+      "%_valides": 0.082
+    },
+    "Temp_Solid": {
+      "seuil": 85.0,
+      "n": 0,
+      "%_valides": 0.0
+    },
+    "Temp_Liquid": {
+      "seuil": 85.0,
+      "n": 7,
+      "%_valides": 0.002
+    }
+  },
+  "rupture_regime_vibration": "Saut de la vibration (médiane ≈0,3 → >2 mm/s) détecté le 2022-11-08",
+  "part_en_marche_%": 86.16,
+  "n_lignes_modelisables": 327851,
+  "stats_nettoyees": {
+    "Torque": {
+      "count": 482509.0,
+      "mean": 70.267,
+      "std": 20.092,
+      "min": 0.0,
+      "25%": 65.681,
+      "50%": 76.173,
+      "75%": 82.606,
+      "max": 94.466
+    },
+    "Vibration": {
+      "count": 482509.0,
+      "mean": 5.362,
+      "std": 2.909,
+      "min": 0.052,
+      "25%": 4.485,
+      "50%": 6.158,
+      "75%": 7.55,
+      "max": 19.543
+    },
+    "Temp_Solid": {
+      "count": 482509.0,
+      "mean": 66.169,
+      "std": 7.129,
+      "min": 17.239,
+      "25%": 61.994,
+      "50%": 67.243,
+      "75%": 71.322,
+      "max": 81.51
+    },
+    "Temp_Liquid": {
+      "count": 406572.0,
+      "mean": 63.735,
+      "std": 8.067,
+      "min": 0.0,
+      "25%": 60.322,
+      "50%": 65.162,
+      "75%": 68.854,
+      "max": 115.477
+    }
+  }
+}

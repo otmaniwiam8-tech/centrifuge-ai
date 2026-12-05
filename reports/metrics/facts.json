@@ -1,0 +1,164 @@
+{
+  "dernier_instant_donnees": "2023-09-05 00:59:00",
+  "dernieres_valeurs": {
+    "Torque": 5.605332374572754,
+    "Vibration": 4.950077772140503,
+    "Temp_Solid": 54.31169001261393,
+    "Temp_Liquid": 52.54810333251953
+  },
+  "derniere_mesure_en_marche": {
+    "date": "2023-09-04 22:48:00",
+    "Torque": 41.12397918701172,
+    "Vibration": 5.387472343444824,
+    "Temp_Solid": 55.34355545043945,
+    "Temp_Liquid": 54.652411869594026,
+    "HI": 36.22619395738806
+  },
+  "HI_moyen_periode_test": 63.8642478745383,
+  "n_evenements_anomalies": 1403,
+  "top_evenements": [
+    {
+      "debut": "2022-12-28 19:09:00",
+      "fin": "2022-12-28 19:17:00",
+      "duree_min": "9",
+      "score_max": "0.8264306942043718",
+      "Torque_max": "11.958800506591796",
+      "Vibration_max": "10.77317485809326",
+      "Temp_Solid_max": "28.320439910888677",
+      "Temp_Liquid_max": "30.63181495666504",
+      "capteur_dominant": "Temp_Solid",
+      "HI_min": NaN
+    },
+    {
+      "debut": "2023-02-15 15:55:00",
+      "fin": "2023-02-15 15:58:00",
+      "duree_min": "4",
+      "score_max": "0.8075235485005579",
+      "Torque_max": "11.28160514831543",
+      "Vibration_max": "5.3535364151000975",
+      "Temp_Solid_max": "23.77080955505371",
+      "Temp_Liquid_max": "24.54016914367676",
+      "capteur_dominant": "Temp_Solid",
+      "HI_min": NaN
+    },
+    {
+      "debut": "2023-02-15 16:15:00",
+      "fin": "2023-02-15 16:29:00",
+      "duree_min": "15",
+      "score_max": "0.8057971619366919",
+      "Torque_max": "65.69375305175781",
+      "Vibration_max": "6.370132923126221",
+      "Temp_Solid_max": "37.88713455200195",
+      "Temp_Liquid_max": "39.45983123779297",
+      "capteur_dominant": "Temp_Solid",
+      "HI_min": "0.0"
+    },
+    {
+      "debut": "2023-02-15 16:49:00",
+      "fin": "2023-02-15 17:49:00",
+      "duree_min": "61",
+      "score_max": "0.8053261078670665",
+      "Torque_max": "89.82376098632812",
+      "Vibration_max": "7.630975914001465",
+      "Temp_Solid_max": "56.41823196411133",
+      "Temp_Liquid_max": "57.15117955207825",
+      "capteur_dominant": "Temp_Solid",
+      "HI_min": "0.0"
+    },
+    {
+      "debut": "2022-12-28 17:29:00",
+      "fin": "2022-12-28 17:29:00",
+      "duree_min": "1",
+      "score_max": "0.8050459525852998",
+      "Torque_max": "11.820859146118163",
+      "Vibration_max": "4.711985969543457",
+      "Temp_Solid_max": "20.446327209472656",
+      "Temp_Liquid_max": "18.75028610229492",
+      "capteur_dominant": "Temp_Liquid",
+      "HI_min": NaN
+    }
+  ],
+  "prevision": {
+    "base_heure": "2023-09-04 23:00:00",
+    "HI_courant": 39.06232172481597,
+    "previsions": {
+      "1": 39.06232172481597,
+      "6": 39.06232172481597,
+      "12": 77.60790916241241,
+      "24": 72.38306834156624
+    },
+    "avertissement": "Prévision statistique du HI, pas une prédiction de panne ni un RUL (aucune défaillance confirmée dans les données)."
+  },
+  "metriques": {
+    "IF": {
+      "n": 65532,
+      "n_positifs_ref": 2308,
+      "n_alertes": 23386,
+      "taux_alertes_%": 35.68638222547763,
+      "accuracy": 0.6220167246536044,
+      "precision": 0.01975540921919097,
+      "recall": 0.2001733102253033,
+      "f1": 0.03596170312135129,
+      "FPR": 0.3625838289257244,
+      "FNR": 0.7998266897746967,
+      "confusion_matrix": [
+        [
+          40300,
+          22924
+        ],
+        [
+          1846,
+          462
+        ]
+      ],
+      "roc_auc": 0.37639552916416574,
+      "pr_auc": 0.02737042250621738,
+      "seuil": 0.5099856994856857
+    },
+    "HI": {
+      "monotonicity_daily": 0.053497942386831275,
+      "trendability_daily": 0.605330656852905,
+      "n_composantes": 3
+    },
+    "prediction": {
+      "1": {
+        "MAE": 4.466506406277483,
+        "MSE": 49.33053399348422,
+        "RMSE": 7.023569889556465,
+        "R2": 0.884245562249442,
+        "MAPE_%": 12.31818686678477,
+        "n": 1128
+      },
+      "6": {
+        "MAE": 10.026408200134714,
+        "MSE": 188.12417208622782,
+        "RMSE": 13.715836543435032,
+        "R2": 0.556427974107125,
+        "MAPE_%": 28.50231158194026,
+        "n": 1113
+      },
+      "12": {
+        "MAE": 17.163784135775042,
+        "MSE": 594.6147780734708,
+        "RMSE": 24.38472427716727,
+        "R2": -0.42122555135244455,
+        "MAPE_%": 73.00735106544299,
+        "n": 1104
+      },
+      "24": {
+        "MAE": 17.449057997866543,
+        "MSE": 633.0855227264525,
+        "RMSE": 25.161190805016613,
+        "R2": -0.46285781206866794,
+        "MAPE_%": 77.02756712992881,
+        "n": 1091
+      }
+    }
+  },
+  "limites": [
+    "Aucune panne confirmée dans les données : pas de RUL.",
+    "Seuils DCS = références, pas des preuves de défaillance.",
+    "Rupture de régime de la vibration le 2022-11-08.",
+    "non exécuté : TensorFlow absent de cet environnement. Lancer `python run_pipeline.py --lstm` après `pip install tensorflow optuna`."
+  ]
+}

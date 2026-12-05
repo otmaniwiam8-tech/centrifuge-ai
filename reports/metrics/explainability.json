@@ -1,0 +1,92 @@
+{
+  "methode": "occlusion (SHAP indisponible)",
+  "importance_variables": {
+    "Vibration": 0.00798,
+    "Vibration_mean60": 0.00649,
+    "Vibration_mean15": 0.00521,
+    "Temp_Solid_mean60": 0.00418,
+    "Temp_Liquid": 0.00394,
+    "Temp_Solid_std60": 0.00379,
+    "Temp_Liquid_std15": 0.00349,
+    "Temp_Liquid_std60": 0.00346,
+    "Torque": 0.0033,
+    "Temp_Liquid_mean60": 0.00313,
+    "Temp_Liquid_mean15": 0.00295,
+    "Vibration_std15": 0.00274,
+    "Temp_Solid_mean15": 0.00268,
+    "Temp_Solid_std15": 0.00264,
+    "Temp_Solid": 0.00259,
+    "Torque_std60": 0.00252,
+    "Vibration_diff1": 0.00233,
+    "Torque_mean15": 0.00211,
+    "Torque_std15": 0.00208,
+    "Torque_mean60": 0.00201,
+    "Vibration_std60": 0.00178,
+    "Temp_Solid_diff1": 0.00148,
+    "Temp_Liquid_diff1": 0.00118,
+    "Torque_diff1": 0.00085
+  },
+  "importance_capteurs": {
+    "Torque": 0.00911,
+    "Vibration": 0.02317,
+    "Temp_Solid": 0.01147,
+    "Temp_Liquid": 0.01247
+  },
+  "explications_top_evenements": [
+    {
+      "instant": "2022-12-28 19:17:00",
+      "score": 0.8264306942043718,
+      "texte": "L'anomalie est principalement associée à des valeurs inhabituelles de : temp. roulement côté solide et de temp. roulement côté liquide. (Contribution statistique au score ; ce n'est pas un diagnostic mécanique.)",
+      "contrib_capteurs": {
+        "Torque": 0.0398,
+        "Vibration": 0.0431,
+        "Temp_Solid": 0.0518,
+        "Temp_Liquid": 0.0445
+      }
+    },
+    {
+      "instant": "2023-02-15 15:58:00",
+      "score": 0.8075235485005579,
+      "texte": "L'anomalie est principalement associée à des valeurs inhabituelles de : temp. roulement côté solide et de torque. (Contribution statistique au score ; ce n'est pas un diagnostic mécanique.)",
+      "contrib_capteurs": {
+        "Torque": 0.0447,
+        "Vibration": 0.0295,
+        "Temp_Solid": 0.0687,
+        "Temp_Liquid": 0.0434
+      }
+    },
+    {
+      "instant": "2023-02-15 16:16:00",
+      "score": 0.8057971619366919,
+      "texte": "L'anomalie est principalement associée à des valeurs inhabituelles de : temp. roulement côté solide et de temp. roulement côté liquide. (Contribution statistique au score ; ce n'est pas un diagnostic mécanique.)",
+      "contrib_capteurs": {
+        "Torque": 0.0389,
+        "Vibration": 0.04,
+        "Temp_Solid": 0.059,
+        "Temp_Liquid": 0.0482
+      }
+    },
+    {
+      "instant": "2023-02-15 16:49:00",
+      "score": 0.8053261078670665,
+      "texte": "L'anomalie est principalement associée à des valeurs inhabituelles de : temp. roulement côté solide et de temp. roulement côté liquide. (Contribution statistique au score ; ce n'est pas un diagnostic mécanique.)",
+      "contrib_capteurs": {
+        "Torque": 0.0273,
+        "Vibration": 0.0234,
+        "Temp_Solid": 0.052,
+        "Temp_Liquid": 0.0344
+      }
+    },
+    {
+      "instant": "2022-12-28 17:29:00",
+      "score": 0.8050459525852998,
+      "texte": "L'anomalie est principalement associée à des valeurs inhabituelles de : temp. roulement côté solide et de torque. (Contribution statistique au score ; ce n'est pas un diagnostic mécanique.)",
+      "contrib_capteurs": {
+        "Torque": 0.0511,
+        "Vibration": 0.0352,
+        "Temp_Solid": 0.0694,
+        "Temp_Liquid": 0.0426
+      }
+    }
+  ]
+}
